@@ -72,7 +72,3 @@ Experiment outputs and reproducibility records are saved in the `transformer_out
 
 
 
-
-- Rishi Jain (I026)
-- Lavanyansh Kain (I029)
-- Aarya Mergu (I036)
